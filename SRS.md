@@ -114,18 +114,20 @@ Admin has some other responsibilities they are :
 
 * View attendance and results
 
+* Manage leave and feedback
+
 ### Staff: 
 
- Staff can conduct quiz/contest, take attendance and upload study materials and question papers. They can also view the attendance status and results of students. They have access to discussion forums.
+ Staff can conduct quiz/contest, take attendance and upload study materials and question papers. They can also view the attendance status and results of students. They have access to discussion forums. They can also apply for leave.
 
 
 ### Student: 
 
- The responsibility of the student is to login into the site and view his/her fee details and be able update his/her personal details. Students can participate in the quiz/contest conducted by the teachers and have access to study materials and discussion forums. They can also view their attendance status and results.
+ The responsibility of the student is to login into the site and view his/her fee details and be able update his/her personal details. Students can participate in the quiz/contest conducted by the teachers and have access to study materials and discussion forums. They can view their attendance status and results. Students can also apply for leave.
 
 ### Parents: 
 
- Parents can view the attendance status of their children. They can check the results and contact teachers regarding any queries. They also get notifications about the events happening in school.
+ Parents can view the attendance status of their children. They can check the results and contact teachers regarding any queries. They also get notifications about the events happening at school.
 
 ## General Constraints :
 
@@ -135,11 +137,11 @@ Proposed web application can be implemented with PHP/Flask for back end design p
 
 ### Interface Constraints :
 
-Since, this is a Web based application it should work on major browsers like Internet explorer, Mozilla Firefox, Google Chrome, Opera etc.
+Since this is a web based application it should work on major browsers like Internet explorer, Mozilla Firefox, Google Chrome, Opera etc.
 
 ### Safety and Security Constraints :
 
- Since, application is intended for the authenticated users only, so anonymous person should not be able to access and operate over the user data.  
+ Since the application is intended for the authenticated users only, anonymous person should not be able to access and operate over the user data.  
 
 ##  External Interface Requirements :
 
